@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicFix | Smart City Complaint Management</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#" class="logo">
+        <i class="fa-solid fa-city"></i> CivicFix
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#issues">Issues</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+    <a href="login.php" class="nav-btn">Login</a>
+    <a href="register.php" class="nav-btn">Register</a>
+</div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <span class="hero-tag">SMART CITY • BETTER TOMORROW</span>
+
+        <h1>BUILD A BETTER CITY,<br>
+            <span>TOGETHER.</span>
+        </h1>
+
+        <p>
+            Your city deserves better. Report public infrastructure
+            problems, track complaints and help create cleaner,
+            safer and smarter communities.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#issues" class="primary-btn">
+                Report an Issue <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#workflow" class="secondary-btn">
+                Explore How It Works
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Your Voice Matters</h3>
+        <p>Every reported issue is a step towards a better city.</p>
+        <a href="#issues">Explore Issues →</a>
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+
+    <div class="section-heading">
+        <span>ABOUT CIVICFIX</span>
+        <h2>Your City. Your Voice. Real Change.</h2>
+        <p>
+            CivicFix connects citizens, municipal authorities and
+            contractors through one transparent complaint platform.
+        </p>
+    </div>
+
+    <div class="about-content">
+        <div>
+            <h3>Making Public Services Better</h3>
+            <p>
+                From damaged roads to overflowing garbage,
+                CivicFix helps citizens report everyday civic
+                problems and follow their progress.
+            </p>
+            <a href="#issues" class="primary-btn">Explore Categories</a>
+        </div>
+
+        <div class="about-highlight">
+            <i class="fa-solid fa-building-circle-check"></i>
+            <h3>A Smarter Way to Improve Our City</h3>
+            <p>Report. Monitor. Improve.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- CIVIC ISSUES -->
+<section class="issues" id="issues">
+
+    <div class="section-heading">
+        <span>REPORT CIVIC PROBLEMS</span>
+        <h2>What Issue Are You Facing?</h2>
+        <p>Select a category to explore the civic problems you can report.</p>
+    </div>
+
+    
+<div class="issue-grid">
+
+    <a href="complaint.php?category=Roads%20%26%20Transport" class="issue-card">
+        <i class="fa-solid fa-road"></i>
+        <h3>Roads & Transport</h3>
+        <p>Potholes, damaged roads, footpaths and traffic problems.</p>
+    </a>
+
+    <a href="complaint.php?category=Water%20Supply" class="issue-card">
+        <i class="fa-solid fa-droplet"></i>
+        <h3>Water Supply</h3>
+        <p>Water shortages, pipeline leaks and supply problems.</p>
+    </a>
+
+    <a href="complaint.php?category=Sanitation" class="issue-card">
+        <i class="fa-solid fa-restroom"></i>
+        <h3>Sanitation</h3>
+        <p>Unclean public toilets and sanitation problems.</p>
+    </a>
+
+    <a href="complaint.php?category=Public%20Facilities" class="issue-card">
+        <i class="fa-solid fa-city"></i>
+        <h3>Public Facilities</h3>
+        <p>Streetlights, parks, public buildings and facilities.</p>
+    </a>
+
+    <a href="complaint.php?category=Other%20Issues" class="issue-card">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        <h3>Other Issues</h3>
+        <p>Report any other civic problem in your area.</p>
+    </a>
+
+</div>
+
+</section>
+
+<!-- WORKFLOW -->
+<section class="workflow" id="workflow">
+
+    <div class="section-heading">
+        <span>SIMPLE PROCESS</span>
+        <h2>How CivicFix Works</h2>
+        <p>A transparent journey from reporting an issue to resolving it.</p>
+    </div>
+
+    <div class="workflow-grid">
+
+        <div class="workflow-card">
+            <span>01</span>
+            <i class="fa-solid fa-file-circle-plus"></i>
+            <h3>Report an Issue</h3>
+            <p>Citizens submit a complaint with details and photos.</p>
+        </div>
+
+        <div class="workflow-card">
+            <span>02</span>
+            <i class="fa-solid fa-user-shield"></i>
+            <h3>Admin Review</h3>
+            <p>Authorities review the complaint and assign the work.</p>
+        </div>
+
+        <div class="workflow-card">
+            <span>03</span>
+            <i class="fa-solid fa-person-digging"></i>
+            <h3>Work in Progress</h3>
+            <p>Contractors complete the work and share progress updates.</p>
+        </div>
+
+        <div class="workflow-card">
+            <span>04</span>
+            <i class="fa-solid fa-circle-check"></i>
+            <h3>Resolution</h3>
+            <p>Authorities verify the completed work and update citizens.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta" id="contact">
+    <h2>Let's Make Our City Better.</h2>
+    <p>Your report can make a real difference in your community.</p>
+    <a href="#issues" class="primary-btn">Explore Civic Issues</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2><i class="fa-solid fa-city"></i> CivicFix</h2>
+    <p>Building cleaner, safer and smarter communities together.</p>
+    <p class="copyright">© 2026 CivicFix. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
